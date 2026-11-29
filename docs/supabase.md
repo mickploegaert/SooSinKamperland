@@ -11,6 +11,7 @@ daarvoor is klaar; je hoeft alleen een project aan te maken en de stappen hieron
 | Tabellen, rechten en RLS-regels | `supabase/schema.sql` |
 | Startgegevens (website-inhoud, activiteiten, sponsoren) | `supabase/seed.sql` |
 | Beheerder koppelen aan een Supabase-account | `supabase/create-admin.sql` |
+| Testgegevens wissen (daarna `seed.sql` opnieuw uitvoeren) | `supabase/reset-test-data.sql` |
 | Gegevens lezen en schrijven | `src/lib/data/supabase/` |
 | Inloggen, uitloggen, sessie | `src/lib/auth/supabase-auth.ts` |
 | Supabase-clients en sleutels | `src/lib/supabase/` |
