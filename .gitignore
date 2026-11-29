@@ -31,9 +31,8 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files — voorbeeld mag wel in git, echte sleutels niet
-.env
-.env.local
-.env.*.local
+.env*
+!.env.example
 
 # vercel
 .vercel
@@ -42,5 +41,9 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# lokale ontwikkeldatabase (wordt vervangen door Supabase)
+# lokale ontwikkeldatabase (DATA_PROVIDER=local)
 /.data
+
+# Supabase CLI (lokale Supabase met Docker)
+/supabase/.temp
+/supabase/.branches
